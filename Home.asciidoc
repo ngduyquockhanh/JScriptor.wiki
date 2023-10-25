@@ -1,1 +1,5 @@
 Welcome to the JScriptor wiki!
+
+Here, you'll find useful information about the entire JScriptor Extension, the functionality it provides, and how to write your script.
+
+Use the sidebar to your right to navigate to a specific page in the Wiki.
