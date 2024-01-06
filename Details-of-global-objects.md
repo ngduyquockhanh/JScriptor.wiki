@@ -217,16 +217,16 @@ jsresult is a object which have to be pass in the end of code to modify request/
 Struct of jsresult is:
 ```JSON
 {
-"data" : null,
-"env" : null
+"request" : null,
+"response" : null
 }
 ```
-- data is where you pass HttpRequest / HttpResponse to modify request / response
-- env is where you save variable to share between pre-script and post-script
+- request is where you pass HttpRequest to modify request 
+- responseis where you pass HttpResponse to modify response
 Example: 
 If you want to modify request with adding a header
 ```
-jsresult.data = jsrequest.withAddedHeader("hash", "123");
+jsresult.request= jsrequest.withAddedHeader("hash", "123");
 jsresult;
 ```
 
