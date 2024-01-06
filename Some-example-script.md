@@ -14,7 +14,7 @@ for (var i = 0; i < paramPairs.length; i++) {
 }
 params[0].value = "modified";
 new_path = "/?" + params[0].name + "=" + params[0].value;
-jsresult.data = jsrequest.withPath(new_path);
+jsresult.request= jsrequest.withPath(new_path);
 jsresult;
 ```
 
@@ -43,7 +43,7 @@ for (var i = 0; i < paramPairs.length; i++) {
 }
 params[0].value = "modified";
 new_body = params[0].name + "=" + params[1].value;
-jsresult.data = jsrequest.withBody(new_body);
+jsresult.request= jsrequest.withBody(new_body);
 jsresult;
 
 ```
@@ -66,7 +66,7 @@ body = jsrequest.bodyToString();
 json_body = JSON.parse(body);
 json_body.a = 2;
 new_raw_body = JSON.stringify(json_body);
-jsresult.data = jsrequest.withBody(new_raw_body);
+jsresult.request= jsrequest.withBody(new_raw_body);
 jsresult;
 
 ```
@@ -90,7 +90,7 @@ modified_request = jsrequest.withPath("/hash");
 modified_request = modified_request.withHeader("Hash", "123");
 modified_request = modified_request.withBody("c=2");
 
-jsresult.data = modified_request;
+jsresult.request= modified_request;
 jsresult;
 ```
 
