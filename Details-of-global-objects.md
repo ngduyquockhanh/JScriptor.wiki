@@ -233,7 +233,7 @@ Struct of jsresult is:
 - responseis where you pass HttpResponse to modify response
 Example: 
 If you want to modify request with adding a header
-```
+```javascript
 jsresult.request= jsrequest.withAddedHeader("hash", "123");
 jsresult;
 ```
