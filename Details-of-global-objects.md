@@ -210,6 +210,14 @@ Like jsrequest, it have many method:
 - return a HttpResponse  object with modified status code
 ### withUpdatedHeader(String name, String value) 
 - return a HttpResponse objection with updated header
+# jsvariable
+jsvariable is a object which help save variable in burp project and get variable from burp project
+
+### setString(String key, String value)
+- set value with key identify
+
+### getString(String key)
+- get value with key
 
 # jsresult
 jsresult is a object which have to be pass in the end of code to modify request/response.
