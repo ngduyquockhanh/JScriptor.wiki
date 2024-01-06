@@ -2,10 +2,15 @@
 JScriptor can help users modify all requests before they go out of Burpsuite and all responses before it is returned to the user. That means, JScriptor can be used with all requests coming from Proxy, Repeater, Intruder, Scanner, ...
 
 # GUI Explain
-JScriptor has 3 tab: Pre-script, Post-script and Setting Library.
-- In Pre-script tab, you have 1 text area to write your code, 1 setting side to limit request which you want to modify (in scope request, or use regex to filter) and 1 toggle button to on/off your pre-script.
-- In Post-script tab, you also have 1 text area to write your code, 1 setting side to limit response which you want to modify (only use regex to filter) and 1 toggle button to on/off your post-script.
-- In Setting Library tab, you can upload your Javascript library like CryptoJS to JScriptor and you can use in both Pre-script and Post-script.
+![image](https://github.com/ngduyquockhanh/JScriptor/assets/87865134/9ad4b2ee-de07-4198-9504-20f8f1ef4b40)
+
+- Table Log: Request and Response which is modified is shown here if save log checkbox is checked
+- Remove Log button: remove all log in Table Log
+- Run pre-script checkbox: run pre-script
+- Run post-script checkbox: run post-script
+- Variable Setting: add variable to Burp project
+- Pure Javascript Library: add file javascript to run with pre-script or post-script
+- Nodejs Library: select node_modules directory to use node modules in pre-script or post-script. Example: If node_modules in C:\Users\admin\test\node_modules, we will select directory: C\Users\admin\test
 
 # How to create your code
 To be able to write code, you need to use Javascript and available objects to do what you want. The end of your code is a variable or an object. 
@@ -13,7 +18,7 @@ If the end of the code is a **jsresult** object with data of **HTTPRequest** / *
 Example:
 If end of code is jsresult with data is HTTPRequest, request will be modified. Modified request will be shown in output of extension.
 ```Javascript
-jsresult.data = jsrequest.withHeader("Hash", "123");
+jsresult.request= jsrequest.withHeader("Hash", "123");
 jsresult;
 ```
 ![image](https://github.com/ngduyquockhanh/JScriptor/assets/87865134/6adbb63f-6328-4399-8861-ad92f32d554a)
