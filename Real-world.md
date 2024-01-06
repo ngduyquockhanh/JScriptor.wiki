@@ -17,7 +17,7 @@ json_body = JSON.parse(body);
 encrypt_data = CryptoJS.AES.encrypt(json_body.data, key).toString();
 json_body.data = encrypt_data;
 new_raw_body = JSON.stringify(json_body);
-jsresult.data = jsrequest.withBody(new_raw_body);
+jsresult.request= jsrequest.withBody(new_raw_body);
 jsresult;
 
 ``` 
@@ -32,7 +32,7 @@ cleartext_data = CryptoJS.AES.decrypt(encrypt_data, key).toString(CryptoJS.enc.U
 
 json_body.data = cleartext_data;
 new_raw_body = JSON.stringify(json_body);
-jsresult.data = jsresponse.withBody(new_raw_body);
+jsresult.response= jsresponse.withBody(new_raw_body);
 jsresult;
 
 ```
