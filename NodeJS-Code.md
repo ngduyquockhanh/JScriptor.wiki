@@ -1,3 +1,11 @@
+# Import modules
+```
+cd C:\Users\admin\test
+npm install node-forge
+npm install buffer
+```
+Import C:\Users\admin\test to Nodejs Library
+
 # Pre-script RSA with AES encrypt
 ```JS
 const forge = require('node-forge')
