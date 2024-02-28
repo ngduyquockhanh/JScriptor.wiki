@@ -57,6 +57,4 @@ cipher.init(Cipher.DECRYPT_MODE, key, gcmSpec);
 cipher.update(encryptedData);
 var decryptedData = cipher.doFinal();
 
-jsresult.request = jsrequest.withHeader("jas", new String(decryptedData));
-jsresult;
 ```
