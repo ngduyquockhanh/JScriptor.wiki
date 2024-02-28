@@ -1,3 +1,4 @@
+# Version < 2.02
 # Work with encrypt API
 When I do penetration testing for mobile API, i see a API with encrypt data in request and encrypt data in response like:
 
